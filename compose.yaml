@@ -1,6 +1,6 @@
 services:
   pubsub:
-    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:595.0.0-emulators@sha256:dcf12ce8d8e52a236200ca891e4d3076d938962897147bb82f2a642336cc3fc8
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1-emulators@sha256:ddf9865dc8322104d50cf7b59988ca53c08c0953cee082d0536f35df51a90d38
     command:
       - gcloud
       - beta
